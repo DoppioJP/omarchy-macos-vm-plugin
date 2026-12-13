@@ -1,0 +1,18 @@
+{
+  "title": "macOS VM",
+  "tooltip": "macOS VM: %1",
+  "start": "Start",
+  "stop": "Stop",
+  "cpu": "CPU Cores",
+  "memory": "Memory",
+  "display": "Display",
+  "state.running": "Running",
+  "state.starting": "Starting",
+  "state.stopping": "Stopping",
+  "state.stopped": "Stopped",
+  "state.notSetUp": "Not set up",
+  "error.status": "Could not read macOS VM status",
+  "error.start": "Failed to start the macOS VM",
+  "error.stop": "Failed to stop the macOS VM",
+  "error.engine": "reims-ctl was not found"
+}

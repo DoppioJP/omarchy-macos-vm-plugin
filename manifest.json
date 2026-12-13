@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "jjp.macos-vm",
+  "name": "macOS VM",
+  "version": "1.0.0",
+  "author": "jjp",
+  "license": "MIT",
+  "description": "Status, start, and stop for the simbox macOS VM",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "macOS VM",
+    "description": "Status, start, and stop for the simbox macOS VM",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
